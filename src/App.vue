@@ -1,9 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import  Test from  './components/test.tsx'
+import CustomerService from './components/CustomerService.vue'
 </script>
 
 <template>
-  <HelloWorld />
-<!--  <Test />-->
+  <CustomerService />
 </template>
