@@ -3,7 +3,7 @@ import { ElMessage } from 'element-plus'
 
 const request = axios.create({
   baseURL: '/api',
-  timeout: 10000
+  timeout: 1000000000
 })
 
 // 请求拦截器 - 自动带上 token
@@ -26,3 +26,4 @@ request.interceptors.response.use(
 )
 
 export default request
+
